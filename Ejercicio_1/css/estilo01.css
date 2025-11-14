@@ -1,0 +1,32 @@
+
+h1, h2{
+    color: red;
+}
+body{
+    background-color: beige;
+}
+
+.verde{
+    color: green;
+    font-weight: 600;
+}
+
+p{
+    text-align: justify;
+    font-size: 15pt;
+}
+.orange{
+
+    color: orange;
+}
+.marron{
+color: brown;
+font-weight: 900;
+font-style: italic;
+}
+.titulo-3{
+    letter-spacing: 3px;
+}
+.titulo-5{
+    letter-spacing: 5px;
+}

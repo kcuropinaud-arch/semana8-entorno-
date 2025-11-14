@@ -1,0 +1,27 @@
+body{
+    background-color: azure;
+}
+h1,h2{
+    text-align: center;
+color: darkblue;
+}
+.imagen1{
+    width: 100%;
+
+}
+p{
+    text-align: justify;
+    font-size: 13px;
+}
+.imagen2{
+    width: 20%;
+    
+}
+.imagenc{
+    text-align: center;
+}
+a{
+    font-size: 20pt;
+    color: red;
+}
+
